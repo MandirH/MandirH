@@ -6,33 +6,40 @@ Construyo plataformas empresariales con **Java, Spring Boot y Angular**, y he ma
 
 ## Proyectos
 
-| Proyecto | Qué es | Mi rol |
-| --- | --- | --- |
-| **Athena** | ERP de logística con gestión de almacenes (WMS), planos 2D y vistas 3D | Project Lead y Full Stack Developer |
-| **InfraSys** | ERP para obras de construcción: presupuestos, metrados, costos y modelos BIM 3D | Project Lead y Full Stack Developer |
-| **PartnerCore** | Plataforma multiempresa de identidad, accesos y auditoría, con SDK de seguridad en Java | Full Stack Developer |
-| **Core de tarjetas, Interbank** | Programas COBOL batch y CICS para tarjetas de crédito, vía On Line Systems | Software Engineer COBOL |
+<table>
+<tr>
+<td width="33%" valign="top"><img src="assets/athena.svg" width="100%" alt="Almacén en 3D"><h3>Athena</h3><b>Project Lead y Full Stack</b><br>ERP de logística con gestión de almacenes (WMS), planos 2D y vistas 3D.</td>
+<td width="33%" valign="top"><img src="assets/infrasys.svg" width="100%" alt="Edificio en obra en 3D"><h3>InfraSys</h3><b>Project Lead y Full Stack</b><br>ERP para obras de construcción: presupuestos, metrados, costos y modelos BIM 3D.</td>
+<td width="33%" valign="top"><img src="assets/partnercore.svg" width="100%" alt="Plataforma base con aplicaciones encima"><h3>PartnerCore</h3><b>Full Stack</b><br>Plataforma multiempresa de identidad, accesos y auditoría, con SDK de seguridad en Java.</td>
+</tr>
+</table>
+
+**Interbank, vía On Line Systems:** tres años como Software Engineer COBOL en el core de tarjetas de crédito.
 
 ## Tecnologías
 
-![Java](https://img.shields.io/badge/Java-0b5c63?style=flat-square&logo=openjdk&logoColor=white)
-![Spring Boot](https://img.shields.io/badge/Spring_Boot-0b5c63?style=flat-square&logo=springboot&logoColor=white)
-![Angular](https://img.shields.io/badge/Angular-0b5c63?style=flat-square&logo=angular&logoColor=white)
-![TypeScript](https://img.shields.io/badge/TypeScript-0b5c63?style=flat-square&logo=typescript&logoColor=white)
-![React](https://img.shields.io/badge/React-0b5c63?style=flat-square&logo=react&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-0b5c63?style=flat-square&logo=postgresql&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-0b5c63?style=flat-square&logo=docker&logoColor=white)
-![Jenkins](https://img.shields.io/badge/Jenkins-0b5c63?style=flat-square&logo=jenkins&logoColor=white)
-![COBOL](https://img.shields.io/badge/COBOL-c2331f?style=flat-square)
-![CICS](https://img.shields.io/badge/CICS-c2331f?style=flat-square)
-![JCL](https://img.shields.io/badge/JCL-c2331f?style=flat-square)
-![DB2](https://img.shields.io/badge/DB2-c2331f?style=flat-square)
+<img src="assets/ciudad-tecnologias.svg" width="100%" alt="Ciudad nocturna en 3D: cada edificio es una tecnología y su altura son los años de proyecto">
+
+<p align="center">
+<img src="https://skillicons.dev/icons?i=java,spring,angular,ts,js,react,nextjs,tailwind,nodejs,python,django&perline=11" alt="Java, Spring, Angular, TypeScript, JavaScript, React, Next.js, Tailwind CSS, Node.js, Python, Django"><br><br>
+<img src="https://skillicons.dev/icons?i=php,laravel,postgres,mysql,docker,jenkins,nginx,linux,aws,github&perline=11" alt="PHP, Laravel, PostgreSQL, MySQL, Docker, Jenkins, Nginx, Linux, AWS, GitHub"><br><br>
+<img src="assets/mainframe.svg" alt="COBOL, CICS, JCL, DB2, TSO, IDz">
+</p>
 
 - **Backend:** Java, Spring Boot, Spring Security, Python, Django, Node.js, PHP, Laravel
 - **Frontend:** TypeScript, Angular, React, Next.js, React Native, Tailwind CSS
 - **Mainframe:** COBOL, CICS, DB2, JCL, TSO, ROSCOE, Control-M, Endevor, IDz
 - **Datos:** PostgreSQL, MySQL, Oracle, Flyway
 - **Cloud y DevOps:** AWS, DigitalOcean, Docker, Jenkins, Dokploy, Nginx, Linux
+
+## Actividad en GitHub
+
+<img src="profile-3d-contrib/profile-night-view.svg" width="100%" alt="Contribuciones del último año en 3D">
+
+<picture>
+<source media="(prefers-color-scheme: dark)" srcset="profile-3d-contrib/snake-dark.svg">
+<img src="profile-3d-contrib/snake.svg" width="100%" alt="Serpiente que recorre las contribuciones">
+</picture>
 
 ## Formación
 
