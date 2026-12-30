@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Mandir Huasco Cabanillas</title>
+<meta name="description" content="Ingeniero de Software. Desarrollo Full Stack con Java, Spring Boot y Angular, y sistemas bancarios Mainframe con COBOL, CICS y JCL.">
+<meta property="og:title" content="Mandir Huasco Cabanillas, Ingeniero de Software">
+<meta property="og:description" content="Full Stack con Java, Spring Boot y Angular. Mainframe bancario con COBOL, CICS y JCL.">
+<meta property="og:type" content="website">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Cpath fill='%23f1dca7' d='M7 3h25v26H0V10z'/%3E%3Cpath fill='%230b5c63' d='M8 12h4v8H8zm8-5h4v8h-4zm8 10h4v8h-4z'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Condensed:wght@600;700&family=IBM+Plex+Sans:wght@400;500;600&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#0c1f22);--ink:light-dark(#10282b,#e9f1f0);--soft:light-dark(#476064,#a9bfc0);--line:light-dark(#cbd8d8,#2b464a);--teal:#0b5c63;--buff:#f1dca7;--red:light-dark(#c2331f,#ff8a73);--link:light-dark(#0b5c63,#86d3d6)}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth;scroll-padding-top:24px}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 "IBM Plex Sans",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"IBM Plex Sans Condensed","IBM Plex Sans",system-ui,sans-serif;line-height:1.05;margin:0;text-wrap:balance}
+h2{font-size:clamp(32px,4vw,44px)}h3{font-size:28px}
+p{margin:0}ul{margin:0;padding-left:1.1em}li+li{margin-top:6px}
+a{color:var(--link);text-underline-offset:3px}
+:focus-visible{outline:3px solid #e8604c;outline-offset:3px}
+.band{padding:clamp(48px,6vw,88px) max(5vw,16px)}
+.in{max-width:1180px;margin:auto}
+.hero{background:var(--teal);color:#fff;padding-block:0;overflow:clip}
+.hero a{color:#fff}
+nav{display:flex;flex-wrap:wrap;gap:0 24px;padding-top:14px}
+nav a{display:inline-flex;align-items:center;min-height:44px;text-decoration:none;font-weight:500}
+nav a:hover{text-decoration:underline}
+.top{display:grid;grid-template-columns:minmax(0,1fr) 300px;gap:40px;align-items:end;padding-top:36px}
+.top>div{padding-bottom:48px}
+h1{font-size:clamp(40px,5.4vw,64px)}
+.role{font-size:21px;font-weight:500;margin-top:14px;color:var(--buff)}
+.lead{font-size:18px;max-width:58ch;margin-top:16px}
+.act{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px}
+.act a{display:inline-flex;align-items:center;min-height:48px;padding:0 22px;border:2px solid #fff;border-radius:4px;font-weight:600;text-decoration:none}
+.act a:first-child{background:var(--buff);border-color:var(--buff);color:#10282b}
+.act a:hover{background:#fff;border-color:#fff;color:#0b5c63}
+.face{display:block;height:auto;border-radius:6px 6px 0 0;width:276px;max-width:100%;margin:0 auto -34px}
+.hero .in{display:flow-root}
+.card{display:block;height:auto;position:relative;width:100%;min-width:820px;margin-bottom:-90px}
+.proj{display:grid;gap:clamp(48px,6vw,80px);margin-top:44px}
+.proj article{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:clamp(24px,5vw,64px);align-items:center}
+.proj article:nth-child(even) .fig{order:2}
+.fig{background:light-dark(#dcecea,#16363a);border-radius:6px;padding:24px}
+.fig svg{display:block;width:100%;height:auto;max-height:330px}
+.sub{color:var(--red);font-weight:600;margin:8px 0 12px}
+.proj ul{margin-top:14px}
+.tech{margin-top:16px;color:var(--soft);font-size:15px}
+.bank{background:var(--buff);color:#10282b}
+.bank .in{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,6fr);gap:clamp(28px,5vw,64px)}
+.bank p{margin-top:16px}
+.field{margin-top:28px}
+.field div{display:flex;align-items:center;gap:12px;margin-top:10px}
+.field i{display:block;height:34px;flex:none;background:repeating-linear-gradient(90deg,#0b5c63 0 calc(100%/var(--n) - 3px),transparent 0 calc(100%/var(--n)));width:calc(var(--n)*5.2%)}
+.field .new{background:repeating-linear-gradient(90deg,#c2331f 0 calc(100%/var(--n) - 3px),transparent 0 calc(100%/var(--n)))}
+.field span{font-weight:600}
+.time{margin-top:36px}
+.row{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,7fr);gap:10px 48px;padding:24px 0;border-top:1px solid var(--line)}
+.row h3{font-size:22px}.row small{display:block;font-size:15px;color:var(--soft);margin-top:6px}
+.bar{height:12px;background:light-dark(#e6eeee,#1b393d);margin-bottom:12px}
+.bar i{display:block;height:100%;background:light-dark(#0b5c63,#5fb7bb);margin-left:var(--a);width:var(--w)}
+.ax{display:grid;grid-template-columns:minmax(0,4fr) minmax(0,7fr);gap:48px;margin-top:32px;font-size:14px;color:var(--soft)}
+.ax div{grid-column:2;display:grid;grid-template-columns:repeat(7,1fr)}
+.ax+.time{margin-top:8px}
+dl{margin:32px 0 0}
+dl div{display:grid;grid-template-columns:minmax(0,3fr) minmax(0,9fr);gap:4px 32px;padding:16px 0;border-top:1px solid var(--line)}
+dt{font-weight:600}dd{margin:0}
+.edu{display:grid;grid-template-columns:1fr 1fr;gap:40px 64px}
+.edu h2{margin-bottom:20px}
+.end{background:var(--teal);color:#fff}.end a{color:#fff}
+.end p{margin-top:14px;max-width:60ch}
+@media(max-width:820px){
+.top,.proj article,.bank .in,.row,.edu{grid-template-columns:minmax(0,1fr)}
+.top{gap:0}.top>div{padding-bottom:24px}
+.proj article:nth-child(even) .fig{order:0}
+.ax{grid-template-columns:minmax(0,1fr)}.ax div{grid-column:1}
+.face{width:220px}.card{margin-bottom:-70px}
+dl div{grid-template-columns:minmax(0,1fr)}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<header class="band hero"><div class="in">
+<nav aria-label="Secciones"><a href="#proyectos">Proyectos</a><a href="#mainframe">Mainframe</a><a href="#experiencia">Experiencia</a><a href="#tecnologias">Tecnologías</a><a href="#contacto">Contacto</a></nav>
+<div class="top">
+<div>
+<h1>Mandir Huasco Cabanillas</h1>
+<p class="role">Ingeniero de Software: Full Stack y Mainframe</p>
+<p class="lead">Construyo plataformas empresariales con Java, Spring Boot y Angular, y he mantenido sistemas bancarios en COBOL, CICS y JCL. También lidero proyectos y equipos de desarrollo con Scrum. Trabajo desde Huánuco, Perú.</p>
+<div class="act"><a href="mailto:fcmh011@gmail.com">Escríbeme</a><a href="https://www.linkedin.com/in/mandir-huasco-b83bbb25b/">LinkedIn</a><a href="https://github.com/MandirH">GitHub</a></div>
+</div>
+<img class="face" src="assets/foto.png" width="276" height="368" alt="Retrato de Mandir Huasco Cabanillas">
+</div>
+<img class="card" src="assets/tarjeta.svg" width="880" height="388" alt="Tarjeta perforada de 80 columnas con el nombre de Mandir y sus tecnologías codificados en las perforaciones">
+</div></header>
+
+<main>
+<section class="band" id="proyectos"><div class="in">
+<h2>Proyectos en Partner Tech</h2>
+<div class="proj">
+<article>
+<div class="fig"><svg role="img" aria-label="Almacén en vista isométrica con tres filas de estanterías" viewBox="-220.768 -110.80000000000001 469.24800000000005 374.8"><path d="M0 -16L242 124L28 248L-215 108Z" fill="#ffffff"/><path d="M-215 108L28 248L28 258L-215 118Z" fill="#c3d8d7"/><path d="M242 124L28 248L28 258L242 134Z" fill="#a3c0bf"/><path d="M0 -5L215 119L180 139L-35 15Z" fill="#2f8f95"/><path d="M-35 15L180 139L180 144L-35 20Z" fill="#0b5c63"/><path d="M215 119L180 139L180 144L215 124Z" fill="#084349"/><path d="M0 -25L33 -6L7 9L-26 -10Z" fill="#f7e8bf"/><path d="M-26 -10L7 9L7 34L-26 15Z" fill="#e3c47f"/><path d="M33 -6L7 9L7 34L33 19Z" fill="#c9a55c"/><path d="M42 -0L75 19L49 34L16 15Z" fill="#f7e8bf"/><path d="M16 15L49 34L49 59L16 40Z" fill="#e3c47f"/><path d="M75 19L49 34L49 59L75 43Z" fill="#c9a55c"/><path d="M85 24L117 43L91 58L58 39Z" fill="#f7e8bf"/><path d="M58 39L91 58L91 83L58 64Z" fill="#e3c47f"/><path d="M117 43L91 58L91 83L117 68Z" fill="#c9a55c"/><path d="M127 48L160 67L133 83L100 64Z" fill="#f7e8bf"/><path d="M100 64L133 83L133 107L100 88Z" fill="#e3c47f"/><path d="M160 67L133 83L133 107L160 92Z" fill="#c9a55c"/><path d="M169 73L202 92L176 107L143 88Z" fill="#f7e8bf"/><path d="M143 88L176 107L176 132L143 113Z" fill="#e3c47f"/><path d="M202 92L176 107L176 132L202 117Z" fill="#c9a55c"/><path d="M0 -45L215 79L180 99L-35 -25Z" fill="#2f8f95"/><path d="M-35 -25L180 99L180 104L-35 -20Z" fill="#0b5c63"/><path d="M215 79L180 99L180 104L215 84Z" fill="#084349"/><path d="M0 -65L33 -46L7 -31L-26 -50Z" fill="#f7e8bf"/><path d="M-26 -50L7 -31L7 -6L-26 -25Z" fill="#e3c47f"/><path d="M33 -46L7 -31L7 -6L33 -21Z" fill="#c9a55c"/><path d="M42 -40L75 -21L49 -6L16 -25Z" fill="#f7e8bf"/><path d="M16 -25L49 -6L49 19L16 -0Z" fill="#e3c47f"/><path d="M75 -21L49 -6L49 19L75 3Z" fill="#c9a55c"/><path d="M127 8L160 27L133 43L100 24Z" fill="#f7e8bf"/><path d="M100 24L133 43L133 67L100 48Z" fill="#e3c47f"/><path d="M160 27L133 43L133 67L160 52Z" fill="#c9a55c"/><path d="M169 33L202 52L176 67L143 48Z" fill="#f7e8bf"/><path d="M143 48L176 67L176 92L143 73Z" fill="#e3c47f"/><path d="M202 52L176 67L176 92L202 77Z" fill="#c9a55c"/><path d="M0 -85L215 39L180 59L-35 -65Z" fill="#2f8f95"/><path d="M-35 -65L180 59L180 64L-35 -60Z" fill="#0b5c63"/><path d="M215 39L180 59L180 64L215 44Z" fill="#084349"/><path d="M0 -105L33 -86L7 -71L-26 -90Z" fill="#f7e8bf"/><path d="M-26 -90L7 -71L7 -46L-26 -65Z" fill="#e3c47f"/><path d="M33 -86L7 -71L7 -46L33 -61Z" fill="#c9a55c"/><path d="M42 -80L75 -61L49 -46L16 -65Z" fill="#f7e8bf"/><path d="M16 -65L49 -46L49 -21L16 -40Z" fill="#e3c47f"/><path d="M75 -61L49 -46L49 -21L75 -37Z" fill="#c9a55c"/><path d="M85 -56L117 -37L91 -22L58 -41Z" fill="#f7e8bf"/><path d="M58 -41L91 -22L91 3L58 -16Z" fill="#e3c47f"/><path d="M117 -37L91 -22L91 3L117 -12Z" fill="#c9a55c"/><path d="M127 -32L160 -13L133 3L100 -16Z" fill="#f7e8bf"/><path d="M100 -16L133 3L133 27L100 8Z" fill="#e3c47f"/><path d="M160 -13L133 3L133 27L160 12Z" fill="#c9a55c"/><path d="M169 -7L202 12L176 27L143 8Z" fill="#f7e8bf"/><path d="M143 8L176 27L176 52L143 33Z" fill="#e3c47f"/><path d="M202 12L176 27L176 52L202 37Z" fill="#c9a55c"/><path d="M-76 39L139 163L104 183L-111 59Z" fill="#2f8f95"/><path d="M-111 59L104 183L104 188L-111 64Z" fill="#0b5c63"/><path d="M139 163L104 183L104 188L139 168Z" fill="#084349"/><path d="M-76 19L-43 38L-70 53L-103 34Z" fill="#f7e8bf"/><path d="M-103 34L-70 53L-70 78L-103 59Z" fill="#e3c47f"/><path d="M-43 38L-70 53L-70 78L-43 63Z" fill="#c9a55c"/><path d="M-34 44L-1 63L-27 78L-60 59Z" fill="#f7e8bf"/><path d="M-60 59L-27 78L-27 103L-60 84Z" fill="#e3c47f"/><path d="M-1 63L-27 78L-27 103L-1 87Z" fill="#c9a55c"/><path d="M8 68L41 87L15 102L-18 83Z" fill="#f7e8bf"/><path d="M-18 83L15 102L15 127L-18 108Z" fill="#e3c47f"/><path d="M41 87L15 102L15 127L41 112Z" fill="#c9a55c"/><path d="M93 117L126 136L99 151L67 132Z" fill="#f7e8bf"/><path d="M67 132L99 151L99 176L67 157Z" fill="#e3c47f"/><path d="M126 136L99 151L99 176L126 161Z" fill="#c9a55c"/><path d="M-76 -1L139 123L104 143L-111 19Z" fill="#2f8f95"/><path d="M-111 19L104 143L104 148L-111 24Z" fill="#0b5c63"/><path d="M139 123L104 143L104 148L139 128Z" fill="#084349"/><path d="M-76 -21L-43 -2L-70 13L-103 -6Z" fill="#f7e8bf"/><path d="M-103 -6L-70 13L-70 38L-103 19Z" fill="#e3c47f"/><path d="M-43 -2L-70 13L-70 38L-43 23Z" fill="#c9a55c"/><path d="M-34 4L-1 23L-27 38L-60 19Z" fill="#f7e8bf"/><path d="M-60 19L-27 38L-27 63L-60 44Z" fill="#e3c47f"/><path d="M-1 23L-27 38L-27 63L-1 47Z" fill="#c9a55c"/><path d="M8 28L41 47L15 62L-18 43Z" fill="#f0705a"/><path d="M-18 43L15 62L15 87L-18 68Z" fill="#c2331f"/><path d="M41 47L15 62L15 87L41 72Z" fill="#962414"/><path d="M51 52L83 71L57 87L24 68Z" fill="#f7e8bf"/><path d="M24 68L57 87L57 111L24 92Z" fill="#e3c47f"/><path d="M83 71L57 87L57 111L83 96Z" fill="#c9a55c"/><path d="M93 77L126 96L99 111L67 92Z" fill="#f7e8bf"/><path d="M67 92L99 111L99 136L67 117Z" fill="#e3c47f"/><path d="M126 96L99 111L99 136L126 121Z" fill="#c9a55c"/><path d="M-152 83L62 207L28 227L-187 103Z" fill="#2f8f95"/><path d="M-187 103L28 227L28 232L-187 108Z" fill="#0b5c63"/><path d="M62 207L28 227L28 232L62 212Z" fill="#084349"/><path d="M-110 88L-77 107L-104 122L-136 103Z" fill="#f7e8bf"/><path d="M-136 103L-104 122L-104 147L-136 128Z" fill="#e3c47f"/><path d="M-77 107L-104 122L-104 147L-77 131Z" fill="#c9a55c"/><path d="M-68 112L-35 131L-61 146L-94 127Z" fill="#f7e8bf"/><path d="M-94 127L-61 146L-61 171L-94 152Z" fill="#e3c47f"/><path d="M-35 131L-61 146L-61 171L-35 156Z" fill="#c9a55c"/><path d="M-26 136L7 155L-19 171L-52 152Z" fill="#f7e8bf"/><path d="M-52 152L-19 171L-19 195L-52 176Z" fill="#e3c47f"/><path d="M7 155L-19 171L-19 195L7 180Z" fill="#c9a55c"/><path d="M17 161L50 180L23 195L-10 176Z" fill="#f7e8bf"/><path d="M-10 176L23 195L23 220L-10 201Z" fill="#e3c47f"/><path d="M50 180L23 195L23 220L50 205Z" fill="#c9a55c"/></svg></div>
+<div><h3>Athena</h3><p class="sub">Project Lead y Full Stack Developer</p>
+<p>ERP de logística y cadena de suministro. Coordiné al equipo y tuve a cargo el módulo de almacenes (WMS).</p>
+<ul><li>Recepción, inventario, picking, empaque y despacho, con zonas y ubicaciones.</li><li>Almacenes representados en planos 2D y vistas 3D.</li><li>Servidores, despliegues CI/CD y migración entre proveedores cloud.</li></ul>
+<p class="tech">API REST, Docker, Jenkins, Dokploy</p></div>
+</article>
+<article>
+<div class="fig"><svg role="img" aria-label="Edificio en obra: dos niveles construidos y uno planificado" viewBox="-186.12800000000001 -198 441.53600000000006 440"><path d="M0 -24L249 120L69 224L-180 80Z" fill="#ffffff"/><path d="M-180 80L69 224L69 236L-180 92Z" fill="#c3d8d7"/><path d="M249 120L69 224L69 236L249 132Z" fill="#a3c0bf"/><path d="M0 -56L10 -50L0 -44L-10 -50Z" fill="#2f8f95"/><path d="M-10 -50L0 -44L0 12L-10 6Z" fill="#0b5c63"/><path d="M10 -50L0 -44L0 12L10 6Z" fill="#084349"/><path d="M99 1L109 7L99 13L88 7Z" fill="#2f8f95"/><path d="M88 7L99 13L99 69L88 63Z" fill="#0b5c63"/><path d="M109 7L99 13L99 69L109 63Z" fill="#084349"/><path d="M197 58L208 64L197 70L187 64Z" fill="#2f8f95"/><path d="M187 64L197 70L197 126L187 120Z" fill="#0b5c63"/><path d="M208 64L197 70L197 126L208 120Z" fill="#084349"/><path d="M-64 -19L-54 -13L-64 -7L-74 -13Z" fill="#2f8f95"/><path d="M-74 -13L-64 -7L-64 49L-74 43Z" fill="#0b5c63"/><path d="M-54 -13L-64 -7L-64 49L-54 43Z" fill="#084349"/><path d="M35 38L45 44L35 50L24 44Z" fill="#2f8f95"/><path d="M24 44L35 50L35 106L24 100Z" fill="#0b5c63"/><path d="M45 44L35 50L35 106L45 100Z" fill="#084349"/><path d="M133 95L144 101L133 107L123 101Z" fill="#2f8f95"/><path d="M123 101L133 107L133 163L123 157Z" fill="#0b5c63"/><path d="M144 101L133 107L133 163L144 157Z" fill="#084349"/><path d="M-128 18L-118 24L-128 30L-139 24Z" fill="#2f8f95"/><path d="M-139 24L-128 30L-128 86L-139 80Z" fill="#0b5c63"/><path d="M-118 24L-128 30L-128 86L-118 80Z" fill="#084349"/><path d="M-29 75L-19 81L-29 87L-40 81Z" fill="#2f8f95"/><path d="M-40 81L-29 87L-29 143L-40 137Z" fill="#0b5c63"/><path d="M-19 81L-29 87L-29 143L-19 137Z" fill="#084349"/><path d="M69 132L80 138L69 144L59 138Z" fill="#2f8f95"/><path d="M59 138L69 144L69 200L59 194Z" fill="#0b5c63"/><path d="M80 138L69 144L69 200L80 194Z" fill="#084349"/><path d="M0 -64L208 56L69 136L-139 16Z" fill="#f7e8bf"/><path d="M-139 16L69 136L69 144L-139 24Z" fill="#e3c47f"/><path d="M208 56L69 136L69 144L208 64Z" fill="#c9a55c"/><path d="M0 -120L10 -114L0 -108L-10 -114Z" fill="#2f8f95"/><path d="M-10 -114L0 -108L0 -52L-10 -58Z" fill="#0b5c63"/><path d="M10 -114L0 -108L0 -52L10 -58Z" fill="#084349"/><path d="M99 -63L109 -57L99 -51L88 -57Z" fill="#2f8f95"/><path d="M88 -57L99 -51L99 5L88 -1Z" fill="#0b5c63"/><path d="M109 -57L99 -51L99 5L109 -1Z" fill="#084349"/><path d="M197 -6L208 0L197 6L187 0Z" fill="#2f8f95"/><path d="M187 0L197 6L197 62L187 56Z" fill="#0b5c63"/><path d="M208 0L197 6L197 62L208 56Z" fill="#084349"/><path d="M-64 -83L-54 -77L-64 -71L-74 -77Z" fill="#2f8f95"/><path d="M-74 -77L-64 -71L-64 -15L-74 -21Z" fill="#0b5c63"/><path d="M-54 -77L-64 -71L-64 -15L-54 -21Z" fill="#084349"/><path d="M35 -26L45 -20L35 -14L24 -20Z" fill="#2f8f95"/><path d="M24 -20L35 -14L35 42L24 36Z" fill="#0b5c63"/><path d="M45 -20L35 -14L35 42L45 36Z" fill="#084349"/><path d="M133 31L144 37L133 43L123 37Z" fill="#2f8f95"/><path d="M123 37L133 43L133 99L123 93Z" fill="#0b5c63"/><path d="M144 37L133 43L133 99L144 93Z" fill="#084349"/><path d="M-128 -46L-118 -40L-128 -34L-139 -40Z" fill="#2f8f95"/><path d="M-139 -40L-128 -34L-128 22L-139 16Z" fill="#0b5c63"/><path d="M-118 -40L-128 -34L-128 22L-118 16Z" fill="#084349"/><path d="M-29 11L-19 17L-29 23L-40 17Z" fill="#2f8f95"/><path d="M-40 17L-29 23L-29 79L-40 73Z" fill="#0b5c63"/><path d="M-19 17L-29 23L-29 79L-19 73Z" fill="#084349"/><path d="M69 68L80 74L69 80L59 74Z" fill="#2f8f95"/><path d="M59 74L69 80L69 136L59 130Z" fill="#0b5c63"/><path d="M80 74L69 80L69 136L80 130Z" fill="#084349"/><path d="M0 -128L208 -8L69 72L-139 -48Z" fill="#f7e8bf"/><path d="M-139 -48L69 72L69 80L-139 -40Z" fill="#e3c47f"/><path d="M208 -8L69 72L69 80L208 0Z" fill="#c9a55c"/><path d="M0 -184L10 -178L0 -172L-10 -178Z" fill="#f0705a" fill-opacity=".12" stroke="#c2331f" stroke-width="2" stroke-dasharray="6 4"/><path d="M-10 -178L0 -172L0 -116L-10 -122Z" fill="#f0705a" fill-opacity=".12" stroke="#c2331f" stroke-width="2" stroke-dasharray="6 4"/><path d="M10 -178L0 -172L0 -116L10 -122Z" fill="#f0705a" fill-opacity=".12" stroke="#c2331f" stroke-width="2" stroke-dasharray="6 4"/><path d="M99 -127L109 -121L99 -115L88 -121Z" fill="#f0705a" fill-opacity=".12" stroke="#c2331f" stroke-width="2" stroke-dasharray="6 4"/><path d="M88 -121L99 -115L99 -59L88 -65Z" fill="#f0705a" fill-opacity=".12" stroke="#c2331f" stroke-width="2" stroke-dasharray="6 4"/><path d="M109 -121L99 -115L99 -59L109 -65Z" fill="#f0705a" fill-opacity=".12" stroke="#c2331f" stroke-width="2" stroke-dasharray="6 4"/><path d="M197 -70L208 -64L197 -58L187 -64Z" fill="#f0705a" fill-opacity=".12" stroke="#c2331f" stroke-width="2" stroke-dasharray="6 4"/><path d="M187 -64L197 -58L197 -2L187 -8Z" fill="#f0705a" fill-opacity=".12" stroke="#c2331f" stroke-width="2" stroke-dasharray="6 4"/><path d="M208 -64L197 -58L197 -2L208 -8Z" fill="#f0705a" fill-opacity=".12" stroke="#c2331f" stroke-width="2" stroke-dasharray="6 4"/><path d="M-64 -147L-54 -141L-64 -135L-74 -141Z" fill="#f0705a" fill-opacity=".12" stroke="#c2331f" stroke-width="2" stroke-dasharray="6 4"/><path d="M-74 -141L-64 -135L-64 -79L-74 -85Z" fill="#f0705a" fill-opacity=".12" stroke="#c2331f" stroke-width="2" stroke-dasharray="6 4"/><path d="M-54 -141L-64 -135L-64 -79L-54 -85Z" fill="#f0705a" fill-opacity=".12" stroke="#c2331f" stroke-width="2" stroke-dasharray="6 4"/><path d="M35 -90L45 -84L35 -78L24 -84Z" fill="#f0705a" fill-opacity=".12" stroke="#c2331f" stroke-width="2" stroke-dasharray="6 4"/><path d="M24 -84L35 -78L35 -22L24 -28Z" fill="#f0705a" fill-opacity=".12" stroke="#c2331f" stroke-width="2" stroke-dasharray="6 4"/><path d="M45 -84L35 -78L35 -22L45 -28Z" fill="#f0705a" fill-opacity=".12" stroke="#c2331f" stroke-width="2" stroke-dasharray="6 4"/><path d="M133 -33L144 -27L133 -21L123 -27Z" fill="#f0705a" fill-opacity=".12" stroke="#c2331f" stroke-width="2" stroke-dasharray="6 4"/><path d="M123 -27L133 -21L133 35L123 29Z" fill="#f0705a" fill-opacity=".12" stroke="#c2331f" stroke-width="2" stroke-dasharray="6 4"/><path d="M144 -27L133 -21L133 35L144 29Z" fill="#f0705a" fill-opacity=".12" stroke="#c2331f" stroke-width="2" stroke-dasharray="6 4"/><path d="M-128 -110L-118 -104L-128 -98L-139 -104Z" fill="#f0705a" fill-opacity=".12" stroke="#c2331f" stroke-width="2" stroke-dasharray="6 4"/><path d="M-139 -104L-128 -98L-128 -42L-139 -48Z" fill="#f0705a" fill-opacity=".12" stroke="#c2331f" stroke-width="2" stroke-dasharray="6 4"/><path d="M-118 -104L-128 -98L-128 -42L-118 -48Z" fill="#f0705a" fill-opacity=".12" stroke="#c2331f" stroke-width="2" stroke-dasharray="6 4"/><path d="M-29 -53L-19 -47L-29 -41L-40 -47Z" fill="#f0705a" fill-opacity=".12" stroke="#c2331f" stroke-width="2" stroke-dasharray="6 4"/><path d="M-40 -47L-29 -41L-29 15L-40 9Z" fill="#f0705a" fill-opacity=".12" stroke="#c2331f" stroke-width="2" stroke-dasharray="6 4"/><path d="M-19 -47L-29 -41L-29 15L-19 9Z" fill="#f0705a" fill-opacity=".12" stroke="#c2331f" stroke-width="2" stroke-dasharray="6 4"/><path d="M69 4L80 10L69 16L59 10Z" fill="#f0705a" fill-opacity=".12" stroke="#c2331f" stroke-width="2" stroke-dasharray="6 4"/><path d="M59 10L69 16L69 72L59 66Z" fill="#f0705a" fill-opacity=".12" stroke="#c2331f" stroke-width="2" stroke-dasharray="6 4"/><path d="M80 10L69 16L69 72L80 66Z" fill="#f0705a" fill-opacity=".12" stroke="#c2331f" stroke-width="2" stroke-dasharray="6 4"/><path d="M0 -192L208 -72L69 8L-139 -112Z" fill="#f0705a" fill-opacity=".12" stroke="#c2331f" stroke-width="2" stroke-dasharray="6 4"/><path d="M-139 -112L69 8L69 16L-139 -104Z" fill="#f0705a" fill-opacity=".12" stroke="#c2331f" stroke-width="2" stroke-dasharray="6 4"/><path d="M208 -72L69 8L69 16L208 -64Z" fill="#f0705a" fill-opacity=".12" stroke="#c2331f" stroke-width="2" stroke-dasharray="6 4"/></svg></div>
+<div><h3>InfraSys</h3><p class="sub">Project Lead y Full Stack Developer</p>
+<p>ERP para planificar y controlar obras de construcción. Lideré la planificación, el equipo y las entregas.</p>
+<ul><li>Presupuestos, partidas, análisis de precios unitarios, metrados, cronogramas y costos.</li><li>Planos 2D y modelos BIM 3D vinculados a la información de la obra.</li><li>Entornos de Desarrollo, UAT y Producción, con validaciones junto a QA.</li></ul>
+<p class="tech">Spring Security, JWT, BIM 3D, Scrum</p></div>
+</article>
+<article>
+<div class="fig"><svg role="img" aria-label="Una base común que sostiene cuatro aplicaciones" viewBox="-213.84 -118 427.68 364"><path d="M0 -32L208 88L0 208L-208 88Z" fill="#2f8f95"/><path d="M-208 88L0 208L0 240L-208 120Z" fill="#0b5c63"/><path d="M208 88L0 208L0 240L208 120Z" fill="#084349"/><path d="M0 -112L69 -72L0 -32L-69 -72Z" fill="#f7e8bf"/><path d="M-69 -72L0 -32L0 72L-69 32Z" fill="#e3c47f"/><path d="M69 -72L0 -32L0 72L69 32Z" fill="#c9a55c"/><path d="M97 -16L166 24L97 64L28 24Z" fill="#ffffff"/><path d="M28 24L97 64L97 128L28 88Z" fill="#c3d8d7"/><path d="M166 24L97 64L97 128L166 88Z" fill="#a3c0bf"/><path d="M-97 0L-28 40L-97 80L-166 40Z" fill="#ffffff"/><path d="M-166 40L-97 80L-97 128L-166 88Z" fill="#c3d8d7"/><path d="M-28 40L-97 80L-97 128L-28 88Z" fill="#a3c0bf"/><path d="M0 76L69 116L0 156L-69 116Z" fill="#f0705a"/><path d="M-69 116L0 156L0 184L-69 144Z" fill="#c2331f"/><path d="M69 116L0 156L0 184L69 144Z" fill="#962414"/></svg></div>
+<div><h3>PartnerCore</h3><p class="sub">Full Stack Developer</p>
+<p>Plataforma multiempresa que centraliza identidad, accesos y administración para las demás aplicaciones de la compañía.</p>
+<ul><li>Verificación en dos pasos, bloqueo por intentos fallidos y control de sesiones por IP y dispositivo.</li><li>Permisos según el rol del usuario y el plan contratado.</li><li>Auditoría con datos sensibles enmascarados y un SDK de seguridad en Java para otras aplicaciones.</li></ul>
+<p class="tech">Java 21, Spring Boot, Angular, TypeScript, Tailwind CSS, PostgreSQL, Flyway</p></div>
+</article>
+</div>
+</div></section>
+
+<section class="band bank" id="mainframe"><div class="in">
+<div><h2>Tres años en el core de tarjetas de un banco</h2>
+<p>En Interbank, a través de On Line Systems, desarrollé y mantuve programas COBOL batch y en línea para tarjetas de crédito.</p>
+<div class="field" style="font-size:16px"><strong>Ampliación del número de contrato</strong>
+<div><i style="--n:7"></i><span>7 caracteres</span></div>
+<div><i class="new" style="--n:12"></i><span>12 caracteres</span></div>
+<p>Ejecuté las pruebas unitarias e integrales del cambio, que llegó a producción sin impactos.</p></div></div>
+<ul>
+<li>Depuración y optimización de programas batch del core financiero con TSO, ROSCOE e IDz.</li>
+<li>Programas en línea COBOL/CICS y procesos JCL, con diagnóstico y corrección de incidencias.</li>
+<li>Cronogramas diarios, semanales y mensuales de jobs en Control-M.</li>
+<li>Pases a UAT y Producción con Endevor y OPE, con control de versiones y trazabilidad.</li>
+<li>Altas, emboce, upgrade y renovación de tarjetas.</li>
+<li>Coordinación de cambios entre equipos para evitar cruces en los mismos programas.</li>
+</ul>
+</div></section>
+
+<section class="band" id="experiencia"><div class="in">
+<h2>Experiencia</h2>
+<div class="ax" aria-hidden="true"><div><span>2020</span><span>2021</span><span>2022</span><span>2023</span><span>2024</span><span>2025</span><span>2026</span></div></div>
+<div class="time"><div class="row"><div><h3>Partner Tech</h3><small>Project Lead y Full Stack Developer, remoto<br>Ene. 2024 a dic. 2026</small></div><div><div class="bar"><i style="--a:57.1%;--w:42.9%"></i></div><p>Proyectos PartnerCore, InfraSys y Athena: desarrollo, análisis funcional, coordinación de equipos y despliegues.</p></div></div>
+<div class="row"><div><h3>Interbank, vía On Line Systems</h3><small>Software Engineer COBOL, remoto<br>Ene. 2023 a ene. 2026</small></div><div><div class="bar"><i style="--a:42.9%;--w:44.0%"></i></div><p>Desarrollo, pruebas y soporte del core de tarjetas de crédito en Mainframe.</p></div></div>
+<div class="row"><div><h3>Partner Tech</h3><small>Full Stack Developer, Huánuco<br>Ene. 2022 a dic. 2023</small></div><div><div class="bar"><i style="--a:28.6%;--w:28.6%"></i></div><p>Plataforma de gestión y tracking de transporte con Spring Boot y Angular: análisis, interfaces, documentación y validación con QA.</p></div></div>
+<div class="row"><div><h3>N&amp;W, vía GFT Technologies</h3><small>Full Stack Developer, Huánuco<br>Set. 2021 a dic. 2022</small></div><div><div class="bar"><i style="--a:23.8%;--w:19.0%"></i></div><p>Portal web con React y Laravel para consultar ventas diarias, movimientos financieros y estados de transacciones.</p></div></div>
+<div class="row"><div><h3>Belén E.I.R.L.</h3><small>Desarrollador de herramientas de gestión, híbrido<br>Jun. a dic. 2020</small></div><div><div class="bar"><i style="--a:6.0%;--w:8.3%"></i></div><p>Herramienta en Excel y VBA para automatizar el control de entradas y salidas de inventario.</p></div></div></div>
+</div></section>
+
+<section class="band" id="tecnologias" style="padding-top:0"><div class="in">
+<h2>Tecnologías</h2>
+<dl>
+<div><dt>Backend</dt><dd>Java, Spring Boot, Spring Security, JWT, REST, Swagger/OpenAPI, Python, Django, Node.js, PHP, Laravel</dd></div>
+<div><dt>Frontend</dt><dd>TypeScript, JavaScript, Angular, React, Next.js, React Native, Tailwind CSS, Nx</dd></div>
+<div><dt>Mainframe</dt><dd>COBOL, CICS, DB2, JCL, TSO, ROSCOE, Control-M, Endevor, OPE, PCSES, IDz, IFX</dd></div>
+<div><dt>Bases de datos</dt><dd>PostgreSQL, MySQL, Oracle, Flyway</dd></div>
+<div><dt>Cloud y DevOps</dt><dd>AWS, Amazon S3, MinIO, DigitalOcean, Docker, Jenkins, Dokploy, Nginx, Linux, GitHub</dd></div>
+<div><dt>Gestión y análisis</dt><dd>Scrum, Jira, Trello, Power BI, SAP, Excel, macros VBA</dd></div>
+</dl>
+</div></section>
+
+<section class="band" style="padding-top:0"><div class="in edu">
+<div><h2>Formación</h2><p><strong>Bachiller en Ingeniería de Sistemas e Informática</strong><br>Universidad de Huánuco, 2017 a 2022</p><p style="margin-top:16px"><strong>Idiomas</strong><br>Español nativo, inglés intermedio</p></div>
+<div><h2>Certificaciones</h2><ul><li>Scrum Fundamentals Certified, SCRUMstudy, 2023 (ID 981999)</li><li>Especialista en Ofimática, Cámara de Comercio Virtual del Perú, 2023</li><li>Linux Essentials Professional Development, NDG, 2022</li><li>Linux Unhatched, NDG, 2022</li></ul></div>
+</div></section>
+</main>
+
+<footer class="band end" id="contacto"><div class="in">
+<h2>Conversemos</h2>
+<p>Si buscas a alguien que pueda desarrollar un producto web, dirigir su entrega o trabajar sobre un sistema Mainframe, escríbeme.</p>
+<div class="act"><a href="mailto:fcmh011@gmail.com">fcmh011@gmail.com</a><a href="https://www.linkedin.com/in/mandir-huasco-b83bbb25b/">LinkedIn</a><a href="https://github.com/MandirH">GitHub</a></div>
+</div></footer>
+</body>
+</html>
