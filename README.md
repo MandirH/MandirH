@@ -32,14 +32,9 @@ Construyo plataformas empresariales con **Java, Spring Boot y Angular**, y he ma
 - **Datos:** PostgreSQL, MySQL, Oracle, Flyway
 - **Cloud y DevOps:** AWS, DigitalOcean, Docker, Jenkins, Dokploy, Nginx, Linux
 
-## Actividad en GitHub
+## Actividad en 2026
 
-<img src="profile-3d-contrib/profile-night-view.svg" width="100%" alt="Contribuciones del último año en 3D">
-
-<picture>
-<source media="(prefers-color-scheme: dark)" srcset="profile-3d-contrib/snake-dark.svg">
-<img src="profile-3d-contrib/snake.svg" width="100%" alt="Serpiente que recorre las contribuciones">
-</picture>
+<img src="assets/actividad.svg" width="100%" alt="Actividad de 2026 en 3D: días con contribuciones en Forgejo y GitHub">
 
 ## Formación
 

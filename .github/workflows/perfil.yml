@@ -1,38 +1,33 @@
 name: Actualizar perfil
 
 on:
-  push:
-    branches: [main]
-    paths: [".github/workflows/perfil.yml"]
   schedule:
-    - cron: "0 8 * * *" # 03:00 en Perú
+    - cron: "17 8 * * *" # 03:17 en Perú
   workflow_dispatch:
 
 permissions:
   contents: write
 
+concurrency:
+  group: perfil
+  cancel-in-progress: true
+
 jobs:
   graficos:
     runs-on: ubuntu-latest
+    timeout-minutes: 10
     steps:
       - uses: actions/checkout@v5
-      - name: Contribuciones en 3D
-        uses: yoshi389111/github-profile-3d-contrib@latest
+      - name: Generar gráfico de actividad
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-          USERNAME: ${{ github.repository_owner }}
-      - name: Serpiente de contribuciones
-        uses: Platane/snk/svg-only@v3
-        with:
-          github_user_name: ${{ github.repository_owner }}
-          outputs: |
-            profile-3d-contrib/snake.svg?color_snake=#c2331f&color_dots=#e6eeee,#a9d5d3,#5fb7bb,#1f8a8f,#0b5c63
-            profile-3d-contrib/snake-dark.svg?color_snake=#f0705a&color_dots=#16363a,#0b5c63,#1f8a8f,#5fb7bb,#a9e5e3
+        run: node scripts/actividad.mjs
       - name: Guardar cambios
         run: |
           git config user.name github-actions
           git config user.email github-actions@github.com
-          git add -A profile-3d-contrib
-          if git commit -m "Actualizar gráficos del perfil"; then
+          git add assets/actividad.svg
+          if ! git diff --cached --quiet; then
+            git commit -m "Actualizar actividad"
             git push
           fi
