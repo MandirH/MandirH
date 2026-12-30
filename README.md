@@ -8,9 +8,9 @@ Construyo plataformas empresariales con **Java, Spring Boot y Angular**, y he ma
 
 <table>
 <tr>
-<td width="33%" valign="top"><img src="assets/athena.svg" width="100%" alt="Almacén en 3D"><h3>Athena</h3><b>Project Lead y Full Stack</b><br>ERP de logística con gestión de almacenes (WMS), planos 2D y vistas 3D.</td>
-<td width="33%" valign="top"><img src="assets/infrasys.svg" width="100%" alt="Edificio en obra en 3D"><h3>InfraSys</h3><b>Project Lead y Full Stack</b><br>ERP para obras de construcción: presupuestos, metrados, costos y modelos BIM 3D.</td>
-<td width="33%" valign="top"><img src="assets/partnercore.svg" width="100%" alt="Plataforma base con aplicaciones encima"><h3>PartnerCore</h3><b>Full Stack</b><br>Plataforma multiempresa de identidad, accesos y auditoría, con SDK de seguridad en Java.</td>
+<td width="33%" valign="top"><img src="assets/athena.svg" width="100%" alt="Puerto en 3D con un barco, grúas y camiones en movimiento"><h3>Athena</h3><b>Project Lead y Full Stack</b><br>ERP de logística con gestión de almacenes (WMS), planos 2D y vistas 3D.</td>
+<td width="33%" valign="top"><img src="assets/infrasys.svg" width="100%" alt="Obra en 3D: una grúa coloca los pisos de un edificio uno a uno"><h3>InfraSys</h3><b>Project Lead y Full Stack</b><br>ERP para obras de construcción: presupuestos, metrados, costos y modelos BIM 3D.</td>
+<td width="33%" valign="top"><img src="assets/partnercore.svg" width="100%" alt="Escudo azul en 3D con un candado y tres aplicaciones en órbita"><h3>PartnerCore</h3><b>Full Stack</b><br>Plataforma multiempresa de identidad, accesos y auditoría, con SDK de seguridad en Java.</td>
 </tr>
 </table>
 
